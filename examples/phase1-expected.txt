@@ -1,0 +1,16 @@
+Student Alex Example (S1) added.
+Student Sam Example (S2) added.
+Course CS101 added.
+Course EE201 added.
+S1 enrolled in CS101.
+S2 enrolled in CS101, S1 moved to waiting list.
+S1 is on the waiting list of CS101.
+S2 dropped CS101, S1 promoted from waiting list.
+S1 is enrolled in CS101.
+S1 enrolled in EE201.
+Course occupancy:
+- CS101: 1/1 (waiting: 0)
+- EE201: 1/2 (waiting: 0)
+Student registrations:
+- S1: CS101 (ENROLLED), EE201 (ENROLLED)
+- S2: none

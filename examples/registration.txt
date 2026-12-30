@@ -1,0 +1,12 @@
+AddStudent S1 Alex Example EE 2 3.70
+AddStudent S2 Sam Example CS 2 3.40
+AddCourse CS101 1 2.00 Mon 09:00 10:00 North
+AddCourse EE201 2 2.00 Mon 10:10 11:00 South
+Apply S1 CS101
+Apply S2 CS101
+GetRegistrationStatus S1 CS101
+Drop S2 CS101
+GetRegistrationStatus S1 CS101
+Apply S1 EE201
+CourseOccupancy
+StudentRegistration
